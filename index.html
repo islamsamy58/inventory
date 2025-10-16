@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.css'
+        integrity='sha512-phGxLIsvHFArdI7IyLjv14dchvbVkEDaH95efvAae/y2exeWBQCQDpNFbOTdV1p4/pIa/XtbuDCnfhDEIXhvGQ=='
+        crossorigin='anonymous' />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <div class="container flex flex-column">
+        <h1>hello</h1>
+        <div class="d-flex">
+            <button class="btn btn-dark" onclick="showproducts()">show broduct</button>
+            <button class="btn btn-primary" onclick="openmodal()">add new phone</button>
+        </div>
+        <table class="table table-dark">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>product name</th>
+                    <th>product price</th>
+                    <th>product qty</th>
+                    <th>actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <div onclick="closemodal()" id="modal" class=" d-none align-items-center justify-content-center">
+        <div onclick="event.stopPropagation()" class=" col-4 bg-white rounded shadow border p-4 d-flex flex-column gap-3 animate__animated animate__fadeInDown">
+            <h3>add new product</h3>
+            <input id="productname" class="form-control" placeholder="enter new phone name" />
+            <input id="productprice" class="form-control" placeholder="enter new phone price" />
+            <input id="productqty" class="form-control" placeholder="enter new phone qty" />
+            <button onclick="addnewphone()" class="btn btn-success">save</button>
+        </div>
+    </div>
+
+    <div onclick="closemodal2()" id="modal2" class=" d-none align-items-center justify-content-center">
+        <div onclick="event.stopPropagation()" class=" col-4 bg-white rounded shadow border p-4 d-flex flex-column gap-3 animate__animated animate__fadeInDown">
+            <h3>edit product</h3>
+            <input id="productname2" class="form-control" placeholder="enter new phone name" />
+            <input id="productprice2" class="form-control" placeholder="enter new phone price" />
+            <input id="productqty2" class="form-control" placeholder="enter new phone qty" />
+            <button onclick= "editphone()" class="btn btn-success">save</button>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./index.js"></script>
+</body>
+
+</html>
